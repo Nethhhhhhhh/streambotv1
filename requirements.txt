@@ -1,0 +1,7 @@
+pyrogram
+py-tgcalls
+yt-dlp
+Pillow
+requests
+TgCrypto
+pynacl
